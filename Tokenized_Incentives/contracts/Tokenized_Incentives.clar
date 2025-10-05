@@ -49,7 +49,6 @@
     claimed: bool
   }
 )
-
 ;; Period statistics
 (define-map period-stats
   uint
