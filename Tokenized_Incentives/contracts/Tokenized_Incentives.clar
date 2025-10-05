@@ -184,7 +184,6 @@
 )
 
 ;; Contributor functions
-
 (define-public (register-contributor)
   (let
     (
