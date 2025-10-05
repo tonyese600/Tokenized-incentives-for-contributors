@@ -23,7 +23,6 @@
 (define-data-var base-reward-per-contribution uint u100000000) ;; 100 tokens (with 6 decimals)
 (define-data-var reward-multiplier uint u100) ;; 1.00x (percentage basis)
 (define-data-var min-contribution-threshold uint u1)
-
 ;; Period management (using sequential periods instead of block heights)
 (define-data-var current-period uint u1)
 (define-data-var period-start-time uint u0)
