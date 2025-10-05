@@ -310,7 +310,6 @@
     (ok true)
   )
 )
-
 ;; Mint additional tokens (owner only)
 (define-public (mint (amount uint) (recipient principal))
   (begin
