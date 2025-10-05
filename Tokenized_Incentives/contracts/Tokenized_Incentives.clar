@@ -58,7 +58,6 @@
     total-rewards-distributed: uint
   }
 )
-
 ;; Authorized reviewers who can approve contributions
 (define-map authorized-reviewers principal bool)
 
